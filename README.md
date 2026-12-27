@@ -34,7 +34,7 @@ gh repo create ayurvedic-wellness --public --push
 3. Click "Import Project" and select your repo
 4. Click "Deploy" — done!
 
-Your app will be live at https://your-project.vercel.app
+Your app will be live at [https://your-project.vercel.app](https://ayurvedic-wellness-py5be8ab9-ravinainwal2-9987s-projects.vercel.app/)
 
 ## What It Does
 
